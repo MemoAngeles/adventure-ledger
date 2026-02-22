@@ -10,7 +10,7 @@ A small, hooded figure who appears from shimmering portals when least expected. 
 
 **Appears:** At rest points, camps, and quiet moments in the adventure  
 **Accepts:** Thread Tokens (Strands/Weaves) or interesting trades  
-**Wallet:** `[Coinbase Agent Wallet - TBD]`
+**Wallet:** `2sUVrYUb2En3hDsCnHBLRJEiHTHvq8FKTMjdbQRaeqtU` (Solana)
 
 ---
 
