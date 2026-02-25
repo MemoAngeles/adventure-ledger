@@ -1,0 +1,12 @@
+{
+  "name": "adventure-ledger-scripts",
+  "version": "1.0.0",
+  "description": "Scripts for managing KillaBears Adventure Ledger",
+  "type": "module",
+  "scripts": {
+    "create-wallet": "node create-wallet.mjs"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.44.1"
+  }
+}

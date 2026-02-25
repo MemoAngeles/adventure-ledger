@@ -1,0 +1,10 @@
+# Secrets - NEVER COMMIT
+wallet-secret.pem
+*.pem
+
+# Generated files
+wex-wallet.json
+node_modules/
+
+# Environment
+.env
