@@ -1,0 +1,2394 @@
+[
+  {
+    "handle": "@DCinNR",
+    "name": "Crusher",
+    "type": "KillaBear",
+    "class": "Berserker",
+    "hp": 27,
+    "maxHp": 27,
+    "atk": 7,
+    "def": 3,
+    "spd": 4,
+    "traits": "Dark fur, diamond teeth, swirl eyes, bone necklace",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Diamond Bite (d6+2 melee, 2-round cooldown)",
+      "Intimidating Roar (enemies -1 ATK for 1 round, 1/battle)"
+    ],
+    "gear": [
+      "Diamond Fangs",
+      "Bone Talisman"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Diamond Fangs",
+      "Bone Talisman"
+    ]
+  },
+  {
+    "handle": "@Deadeye_gg",
+    "name": "Dead Eye",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Purple zombie, exposed ribs, laser eye, undead",
+    "abilities": [
+      "Laser Eye (d8 ranged, 2-round cooldown)",
+      "Undead Resilience (ignore first killing blow, drop to 1 HP instead, 1/battle)",
+      "Holdfast (protect adjacent ally)"
+    ],
+    "gear": [
+      "Laser Eye",
+      "Undead Resilience"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Laser Eye",
+      "Undead Resilience"
+    ]
+  },
+  {
+    "handle": "@RKillaKing",
+    "name": "Rainbow King",
+    "type": "KillaBear",
+    "class": "Prismatic Sovereign",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 4,
+    "spd": 6,
+    "traits": "Rainbow fur, cigar, portal conduit, The Source",
+    "abilities": [
+      "Prismatic Burst (d8 damage, 3-round cooldown)",
+      "Aura of The Source (+1 to all ally rolls)",
+      "Portal Flicker (teleport short distance, 1/battle)"
+    ],
+    "gear": [
+      "Crown of Containment",
+      "Prismatic Charges x3"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Crown of Containment",
+      "Prismatic Charges x3"
+    ]
+  },
+  {
+    "handle": "@craigscoinpurse",
+    "name": "Mog",
+    "type": "KillaBear",
+    "class": "Shadow Stalker",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 3,
+    "spd": 6,
+    "traits": "Black fur, green cat eyes, rainbow shades (cosmetic)",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Vanish (disengage without opportunity attack)",
+      "Feline Reflexes (+2 dodge, 1/battle)"
+    ],
+    "gear": [
+      "Rainbow Shades",
+      "Feline Reflexes"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Rainbow Shades",
+      "Feline Reflexes"
+    ]
+  },
+  {
+    "handle": "@Mztizo",
+    "name": "Kenshi",
+    "type": "KillaBear",
+    "class": "Blind Monk",
+    "hp": 26,
+    "maxHp": 26,
+    "atk": 6,
+    "def": 5,
+    "spd": 5,
+    "traits": "White bear, bandaged eyes, blind, purple accents",
+    "abilities": [
+      "Inner Sight (immune to blind/illusion)",
+      "Flurry of Blows (two attacks at -2 ATK each)",
+      "Binding Wraps (restrain enemy 1 round, 1/battle)"
+    ],
+    "gear": [
+      "Binding Wraps",
+      "Inner Sight"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Binding Wraps",
+      "Inner Sight"
+    ]
+  },
+  {
+    "handle": "@MethodsNFT",
+    "name": "Dynamo",
+    "nickname": "Mo",
+    "type": "KillaBear",
+    "class": "Field Medic",
+    "hp": 24,
+    "maxHp": 24,
+    "atk": 4,
+    "def": 5,
+    "spd": 4,
+    "traits": "White fur, backwards black cap, purple polka-dot accents, Grimheart bloodline",
+    "abilities": [
+      "Triage (heal d6+2 to ally, 1/battle)",
+      "Grimheart Pulse (revive downed ally to 1 HP, 1/battle)",
+      "Combat Medic (heal d4 while attacking)"
+    ],
+    "gear": [
+      "Backwards Cap",
+      "Healer's Touch"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Backwards Cap",
+      "Healer's Touch"
+    ]
+  },
+  {
+    "handle": "@H20KT36",
+    "name": "Agent 1968",
+    "type": "KillaBear",
+    "class": "Feral Operative",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 7,
+    "def": 3,
+    "spd": 5,
+    "traits": "Pink fur, hollow dark eyes, sharp fangs, unhinged",
+    "abilities": [
+      "Frenzy (crit range 19-20)",
+      "Hollow Gaze (fear: enemy -2 ATK for 1 round, 1/battle)",
+      "Razor Fang Lunge (d8 melee, 2-round cooldown)"
+    ],
+    "gear": [
+      "Hollow Gaze",
+      "Razor Fangs"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Hollow Gaze",
+      "Razor Fangs"
+    ]
+  },
+  {
+    "handle": "@DizzVicious",
+    "name": "Dizzy",
+    "type": "KillaBear",
+    "class": "Chaos Brawler",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 4,
+    "traits": "Brown fur, spiral dizzy eyes, sharp fangs, ancestral bloodline, ROOT-immune",
+    "abilities": [
+      "Wildcard (nat 19-20: random bonus effect)",
+      "Spiral Gaze (confuse enemy, -2 to next roll, 1/battle)",
+      "ROOT Immunity (immune to ROOT corruption)"
+    ],
+    "gear": [
+      "Spiral Gaze",
+      "Sharp Fangs"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Spiral Gaze",
+      "Sharp Fangs"
+    ]
+  },
+  {
+    "handle": "@Zpenning1",
+    "name": "Po Boy",
+    "type": "KillaBear",
+    "class": "Bonded",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 5,
+    "spd": 4,
+    "traits": "Panda fur, silly face, baby blue Suzuika on head (just friends, no powers yet)",
+    "abilities": [
+      "Suzuika Bond (variable bond abilities, currently dormant)",
+      "Thick Hide (+1 DEF when stationary)",
+      "Panda Charm (non-hostile NPCs more friendly)"
+    ],
+    "gear": [
+      "Baby Suzuika Companion",
+      "Thick Hide"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Baby Suzuika Companion",
+      "Thick Hide"
+    ]
+  },
+  {
+    "handle": "@HTP8181",
+    "name": "Killa Bone",
+    "type": "KillaBear",
+    "class": "Berserker",
+    "hp": 27,
+    "maxHp": 27,
+    "atk": 7,
+    "def": 3,
+    "spd": 4,
+    "traits": "Skull bear, feral, bullet belt, Ceta Ko curse, doesn't recognize friend from foe",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Ceta Ko Curse (may attack allies on fumble)",
+      "Bone Crush (d8 melee, 2-round cooldown)"
+    ],
+    "gear": [
+      "Bullet Belt",
+      "Bone Armor"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Bullet Belt",
+      "Bone Armor"
+    ]
+  },
+  {
+    "handle": "@ZoroRune",
+    "name": "ZoroBear",
+    "type": "KillaBear",
+    "class": "Monk/Martial",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 5,
+    "traits": "Red fur, white demon half-mask, bulletproof vest, 2 katanas, Kenj\u014dkai warrior",
+    "abilities": [
+      "Dual Katana Strike (two attacks at -1 ATK each)",
+      "Kenj\u014dkai Discipline (+2 DEF when focused, 1 round)",
+      "Mask of the Demon (fear aura, 1/battle)"
+    ],
+    "gear": [
+      "Dual Katanas",
+      "Bulletproof Vest",
+      "Demon Half-Mask"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Dual Katanas",
+      "Bulletproof Vest",
+      "Demon Half-Mask"
+    ]
+  },
+  {
+    "handle": "@unrealsnkrs",
+    "name": "UNrealZ",
+    "type": "KillaBear",
+    "class": "Berserker",
+    "hp": 27,
+    "maxHp": 27,
+    "atk": 7,
+    "def": 3,
+    "spd": 4,
+    "traits": "Purple zombie, bone through head, exposed ribs, unhinged jaw",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Death Knell (roar stuns 1 enemy, 1/battle)",
+      "Undead Fury (ignore pain: no fumble penalty for 1 round)"
+    ],
+    "gear": [
+      "Bone Spike",
+      "Tattered Hide"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Bone Spike",
+      "Tattered Hide"
+    ]
+  },
+  {
+    "handle": "@DigiDigiDigi",
+    "name": "Louis",
+    "nickname": "Lewie",
+    "type": "KillaBear",
+    "class": "Tech/Hacker",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 3,
+    "def": 4,
+    "spd": 4,
+    "traits": "Checkered fur, red hoodie, nerdy glasses, tech expert",
+    "abilities": [
+      "Hack Enemy (d20, 14+: stun 1 enemy, 2-round cooldown)",
+      "Deploy Drone (scout, reveal stats, 1/battle)",
+      "Shield Boost (+5 temp HP to ally, 1/battle)"
+    ],
+    "gear": [
+      "Nerdy Glasses",
+      "Tech Toolkit"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Nerdy Glasses",
+      "Tech Toolkit"
+    ]
+  },
+  {
+    "handle": "@illezo",
+    "name": "Icubus",
+    "type": "KillaCub",
+    "class": "Stalker/Assassin",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 2,
+    "spd": 7,
+    "traits": "Black cub, golden wings, red glasses, cross-stitch eyes, gold pacifier",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Golden Wings (glide: ignore terrain penalties)",
+      "Shadow Pounce (bonus attack from stealth, 1/battle)"
+    ],
+    "gear": [
+      "Golden Wings",
+      "Red Glasses"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Golden Wings",
+      "Red Glasses"
+    ]
+  },
+  {
+    "handle": "@Ho11a",
+    "name": "BearBot",
+    "type": "BearBot",
+    "class": "Tank/Guardian",
+    "hp": 22,
+    "maxHp": 22,
+    "atk": 4,
+    "def": 7,
+    "spd": 2,
+    "traits": "Red eyes, metal jaw, Dr. Fomo's helper",
+    "abilities": [
+      "Shield Wall (reduce party damage by 1)",
+      "Metal Jaw Clamp (d6+1, grapple target, 2-round cooldown)",
+      "Self-Repair (heal d4, 1/battle)"
+    ],
+    "gear": [
+      "Metal Jaw",
+      "Armor Plating"
+    ],
+    "backpack": [
+      "Repair Kit",
+      "Flashlight",
+      "Emergency Rations x3",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Carbon Fiber Rope (15m)"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Metal Jaw",
+      "Armor Plating"
+    ]
+  },
+  {
+    "handle": "@WillTriMac",
+    "name": "Finbear Furrious",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Military commander, axe fighter, hand-to-hand expert",
+    "abilities": [
+      "Axe Cleave (+2 melee attacks)",
+      "Holdfast (protect adjacent ally)",
+      "Rally Cry (+1 ATK to all allies for 1 round, 1/battle)"
+    ],
+    "gear": [
+      "Battle Axe",
+      "Military Vest"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Battle Axe",
+      "Military Vest"
+    ]
+  },
+  {
+    "handle": "@PCK_eth",
+    "name": "Hunter Holdem",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Green camo fur, green visor, gambler/hustler",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Gambler's Luck (reroll one d20, 1/battle)",
+      "Card Trick (distract enemy, -2 next roll, 1/battle)"
+    ],
+    "gear": [
+      "Camo Cloak",
+      "Lucky Visor"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Camo Cloak",
+      "Lucky Visor"
+    ]
+  },
+  {
+    "handle": "@implantsanta",
+    "name": "Captain Z",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Green zombie, captain's hat, crystal on forehead, stitched arm",
+    "abilities": [
+      "Crystal Focus (d8 ranged, 3-round cooldown)",
+      "Undead Command (rally undead allies +1 ATK, 1/battle)",
+      "Holdfast (protect adjacent ally)"
+    ],
+    "gear": [
+      "Captain's Hat",
+      "Forehead Crystal"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Captain's Hat",
+      "Forehead Crystal"
+    ]
+  },
+  {
+    "handle": "@iCaptainRalph",
+    "name": "Ralph",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Black bear, aviator goggles, blue KB cap, pink scarf",
+    "abilities": [
+      "Aerial Assault (drop attack from height, +2 damage)",
+      "Holdfast (protect adjacent ally)",
+      "Scarf Whip (d4 ranged, disarm on 18+)"
+    ],
+    "gear": [
+      "Aviator Goggles",
+      "KB Cap"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Aviator Goggles",
+      "KB Cap"
+    ]
+  },
+  {
+    "handle": "@fintechjunkie",
+    "name": "Montgomery Steel",
+    "type": "KillaBear",
+    "class": "Bonded",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 5,
+    "spd": 4,
+    "traits": "White fur, top hat, vest, blue-turquoise glowing eyes, Suzuika telekinesis",
+    "abilities": [
+      "Telekinetic Push (d6 force damage, push enemy back)",
+      "Suzuika Bond (variable abilities)",
+      "Gentleman's Guard (+2 DEF when protecting allies, 1/battle)"
+    ],
+    "gear": [
+      "Top Hat",
+      "Gentleman's Vest"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Top Hat",
+      "Gentleman's Vest"
+    ]
+  },
+  {
+    "handle": "@TAR1008",
+    "name": "Neon Reaper",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Day of the Dead fur, from Miktah/Calaverna",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Death's Dance (dodge + counter-attack, 1/battle)",
+      "Calaverna Curse (mark enemy: take +2 damage from all sources, 1/battle)"
+    ],
+    "gear": [
+      "Reaper's Scythe",
+      "Calaverna Mask"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Reaper's Scythe",
+      "Calaverna Mask"
+    ]
+  },
+  {
+    "handle": "@DustyPineCreative",
+    "name": "Purp-etrator",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Beige fur, purple ski-mask, Ski-Mafia/Ski Mask Gang",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Ski Mask Intimidation (enemy -1 ATK, 1/battle)",
+      "Vanish (disengage without opportunity attack)"
+    ],
+    "gear": [
+      "Purple Ski Mask",
+      "Concealed Blade"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Purple Ski Mask",
+      "Concealed Blade"
+    ]
+  },
+  {
+    "handle": "@tuck_nft",
+    "name": "Blu the Brave",
+    "type": "KillaBear",
+    "class": "Tank/Guardian",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 6,
+    "spd": 3,
+    "traits": "Blue bear, Ursoth-style ancient armor",
+    "abilities": [
+      "Shield Wall (reduce party damage by 1)",
+      "Ancient Armor (+1 DEF passive)",
+      "Ursoth's Wrath (d8+2 melee, 3-round cooldown)"
+    ],
+    "gear": [
+      "Ancient Armor",
+      "Ursoth Shield"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Ancient Armor",
+      "Ursoth Shield"
+    ]
+  },
+  {
+    "handle": "@Kahyodev",
+    "name": "Stitchz",
+    "type": "KillaBear",
+    "class": "Medic/Support",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 4,
+    "def": 5,
+    "spd": 4,
+    "traits": "Patchwork bear, purple scarf, Patches-type",
+    "abilities": [
+      "Heal (d6 HP to ally, 1/battle)",
+      "Stitch Up (remove negative status from ally, 1/battle)",
+      "Patchwork Resilience (take half damage once, 1/battle)"
+    ],
+    "gear": [
+      "Purple Scarf",
+      "Sewing Kit"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Purple Scarf",
+      "Sewing Kit"
+    ]
+  },
+  {
+    "handle": "@SupaAndre",
+    "name": "Grumps",
+    "type": "KillaBear",
+    "class": "Blind Seer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 5,
+    "spd": 5,
+    "traits": "Beige fur, blindfolded, angry, purple scarf, #984",
+    "abilities": [
+      "Tremorsense (can't be flanked)",
+      "Blind Rage (below 50% HP: +2 ATK)",
+      "Seismic Slam (d8 AoE, hit 2 enemies, 3-round cooldown)"
+    ],
+    "gear": [
+      "Blindfold",
+      "Purple Scarf"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Blindfold",
+      "Purple Scarf"
+    ]
+  },
+  {
+    "handle": "@ScooterMcScoob",
+    "name": "Terry",
+    "type": "KillaBear",
+    "class": "Tech/Hacker",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 3,
+    "def": 4,
+    "spd": 4,
+    "traits": "White fur, orange mullet, nerdy glasses, non-fighter, professor/alchemist",
+    "abilities": [
+      "Alchemy (craft potions: heal d6, 1/battle)",
+      "Scan (reveal enemy weakness, 1/battle)",
+      "Shield Boost (+5 temp HP to ally, 1/battle)"
+    ],
+    "gear": [
+      "Nerdy Glasses",
+      "Alchemy Kit"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Nerdy Glasses",
+      "Alchemy Kit"
+    ]
+  },
+  {
+    "handle": "@TattedTangoTony",
+    "name": "Candy Crush",
+    "type": "KillaCub",
+    "class": "Berserker",
+    "hp": 22,
+    "maxHp": 22,
+    "atk": 5,
+    "def": 2,
+    "spd": 5,
+    "traits": "Purple gummy, candyskull mask, rocket backpack, clown's mace, regenerative, from Calaverna",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Regeneration (heal 2 HP at start of each round)",
+      "Rocket Boost (charge attack: d8, 2-round cooldown)"
+    ],
+    "gear": [
+      "Clown's Mace",
+      "Rocket Backpack",
+      "Candyskull Mask"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Clown's Mace",
+      "Rocket Backpack",
+      "Candyskull Mask"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Grimwood Reaper",
+    "type": "KillaCub",
+    "class": "Stalker/Assassin",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 2,
+    "spd": 7,
+    "traits": "Wooden fur, wooden mask, scythe, nightmare puppet",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Nightmare Puppet (fear: enemy -2 ATK, 1/battle)",
+      "Reaper's Scythe (d8 melee, 3-round cooldown)"
+    ],
+    "gear": [
+      "Wooden Scythe",
+      "Nightmare Mask"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Wooden Scythe",
+      "Nightmare Mask"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Fomo Jr.",
+    "type": "KillaBear",
+    "class": "Tech/Hacker",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 3,
+    "def": 4,
+    "spd": 4,
+    "traits": "Peach fur, Dr. Fomo's nephew, insecure but very smart",
+    "abilities": [
+      "Hack Enemy (d20, 14+: stun 1 enemy, 2-round cooldown)",
+      "Fomo Legacy (auto-success on tech checks)",
+      "Overcharge (boost ally's next attack +3, 1/battle)"
+    ],
+    "gear": [
+      "Fomo Family Datapad",
+      "Prototype Scanner"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Fomo Family Datapad",
+      "Prototype Scanner"
+    ]
+  },
+  {
+    "handle": "@ScooterMcScoob",
+    "name": "ScooterBear",
+    "type": "KillaBear",
+    "class": "Chaos Brawler",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 4,
+    "traits": "DOD fur, 3D glasses, yellow beanie",
+    "abilities": [
+      "Wildcard (nat 19-20: random bonus effect)",
+      "3D Vision (+1 to perception rolls)",
+      "Beanie Bash (headbutt d6+1, 2-round cooldown)"
+    ],
+    "gear": [
+      "3D Glasses",
+      "Yellow Beanie"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "3D Glasses",
+      "Yellow Beanie"
+    ]
+  },
+  {
+    "handle": "@ScooterMcScoob",
+    "name": "Frutti Tutti Freddie",
+    "type": "KillaBear",
+    "class": "Chaos Brawler",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 4,
+    "traits": "Colorful fur, purple scarf, yellow beanie, FreddyBear hockey mask",
+    "abilities": [
+      "Wildcard (nat 19-20: random bonus effect)",
+      "Hockey Mask Terror (fear, 1/battle)",
+      "Frutti Fury (multi-color blast d6, 2-round cooldown)"
+    ],
+    "gear": [
+      "FreddyBear Hockey Mask",
+      "Purple Scarf"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "FreddyBear Hockey Mask",
+      "Purple Scarf"
+    ]
+  },
+  {
+    "handle": "@ScooterMcScoob",
+    "name": "El Duque",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Black fur, heart eyes, cowboy hat, bulletproof vest, bandana",
+    "abilities": [
+      "Quick Draw (always goes first in round 1)",
+      "Holdfast (protect adjacent ally)",
+      "Duelist's Challenge (1v1 duel: both get +2 ATK but can only target each other, 1/battle)"
+    ],
+    "gear": [
+      "Cowboy Hat",
+      "Bulletproof Vest"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Cowboy Hat",
+      "Bulletproof Vest"
+    ]
+  },
+  {
+    "handle": "@Digital_dad23",
+    "name": "Rok",
+    "type": "KillaBear",
+    "class": "Sovereign/Leader",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 4,
+    "spd": 4,
+    "traits": "Blue stripes, red demon half-mask, sunglasses from future, Lone Paws Chief, Book 2 main character",
+    "abilities": [
+      "Aura (+1 to all ally rolls)",
+      "Chief's Command (all allies +2 ATK for 1 round, 1/battle)",
+      "Primal Instinct (auto-detect ambushes)"
+    ],
+    "gear": [
+      "Demon Half-Mask",
+      "Future Sunglasses"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Demon Half-Mask",
+      "Future Sunglasses"
+    ]
+  },
+  {
+    "handle": "@carebwastaken",
+    "name": "Zennie Leafclaw",
+    "type": "KillaBear",
+    "class": "Monk/Martial",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 5,
+    "traits": "Green gummy, zen warrior",
+    "abilities": [
+      "Flurry (two attacks at -2 ATK each)",
+      "Zen Focus (+2 DEF for 1 round, 1/battle)",
+      "Leaf Wind (d6 ranged, push enemy back)"
+    ],
+    "gear": [
+      "Zen Bracers",
+      "Leaf Cloak"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Zen Bracers",
+      "Leaf Cloak"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Onikuma",
+    "type": "KillaCub",
+    "class": "Tank/Guardian",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 5,
+    "spd": 4,
+    "traits": "Green gummy cub, blindfold, plasma armor, plasma skull companion",
+    "abilities": [
+      "Shield Wall (reduce party damage by 1)",
+      "Plasma Armor (+2 DEF, 1/battle)",
+      "Plasma Skull Strike (d8 ranged, 3-round cooldown)"
+    ],
+    "gear": [
+      "Plasma Armor",
+      "Plasma Skull"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Plasma Armor",
+      "Plasma Skull"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Cuddle Cutter",
+    "type": "KillaBit",
+    "class": "Monk/Martial",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 3,
+    "spd": 5,
+    "traits": "Pink, pixel, rainbow grills, ice sword",
+    "abilities": [
+      "Ice Sword Strike (d8 melee, freeze on 18+, 2-round cooldown)",
+      "Flurry (two attacks at -2 ATK each)",
+      "Pixel Phase (dodge one attack, 1/battle)"
+    ],
+    "gear": [
+      "Ice Sword",
+      "Rainbow Grills"
+    ],
+    "backpack": [
+      "Self-powered (no supplies needed)",
+      "Built-in Scanner",
+      "Interface Port"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Ice Sword",
+      "Rainbow Grills"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Kaenix",
+    "type": "KillaCub",
+    "class": "Berserker",
+    "hp": 22,
+    "maxHp": 22,
+    "atk": 5,
+    "def": 2,
+    "spd": 5,
+    "traits": "White X1 mutant, red mohawk, cursed flaming sword, X across chest",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Cursed Flame Sword (d8 fire damage, 2-round cooldown)",
+      "X-Mark (marked enemy takes +1 damage from all, 1/battle)"
+    ],
+    "gear": [
+      "Cursed Flaming Sword",
+      "X-Marked Armor"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Cursed Flaming Sword",
+      "X-Marked Armor"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Zed",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Red fur, leather mask, zipper mouth, silent",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Silent Kill (if attack kills from stealth, no noise alert)",
+      "Zipper Mouth (immune to interrogation/charm)"
+    ],
+    "gear": [
+      "Leather Mask",
+      "Silent Blade"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Leather Mask",
+      "Silent Blade"
+    ]
+  },
+  {
+    "handle": "@scott88afl",
+    "name": "Baron Von Fluffington",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Beige, aviator goggles, top hat, DOUBLE AGENT for resistance",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Double Agent (gather intel on enemy plans, 1/battle)",
+      "Gentleman's Deception (appear harmless, +3 to stealth)"
+    ],
+    "gear": [
+      "Aviator Goggles",
+      "Top Hat"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Aviator Goggles",
+      "Top Hat"
+    ]
+  },
+  {
+    "handle": "@Merric450",
+    "name": "Merric",
+    "type": "KillaCub",
+    "class": "Berserker",
+    "hp": 22,
+    "maxHp": 22,
+    "atk": 5,
+    "def": 2,
+    "spd": 5,
+    "traits": "Camo fur, demon wings, demon tail, cursed flaming sword, royal crown, skull armor",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Demon Wings (flight, ignore terrain)",
+      "Cursed Flame Sword (d8 fire, 2-round cooldown)"
+    ],
+    "gear": [
+      "Cursed Flaming Sword",
+      "Royal Crown",
+      "Skull Armor"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Cursed Flaming Sword",
+      "Royal Crown",
+      "Skull Armor"
+    ]
+  },
+  {
+    "handle": "@TommyKingham",
+    "name": "Kamikaze Kitsune",
+    "type": "KillaBear",
+    "class": "Monk/Martial",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 5,
+    "traits": "Colorful fur, Kitsune fox mask, black turtleneck, from Kenj\u014dkai",
+    "abilities": [
+      "Flurry (two attacks at -2 ATK each)",
+      "Kitsune Fire (d6 fire AoE, 3-round cooldown)",
+      "Fox Spirit (dodge one attack, counter for d4, 1/battle)"
+    ],
+    "gear": [
+      "Kitsune Mask",
+      "Black Turtleneck"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Kitsune Mask",
+      "Black Turtleneck"
+    ]
+  },
+  {
+    "handle": "@DomenicoPignato",
+    "name": "Redeye-claw 1894",
+    "type": "KillaBit",
+    "class": "Tech/Hacker",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 0,
+    "def": 3,
+    "spd": 4,
+    "traits": "Black fur, red eyes, cyborg/robot arm, battle-worn",
+    "abilities": [
+      "Hack Enemy (d20, 14+: stun, 2-round cooldown)",
+      "BearPod Strike (d20, 12+: 2d6 damage, 3-round cooldown)",
+      "Cyborg Scan (reveal weakness + enemy HP, 1/battle)"
+    ],
+    "gear": [
+      "Cyborg Arm",
+      "Scanner Module"
+    ],
+    "backpack": [
+      "Self-powered (no supplies needed)",
+      "Built-in Scanner",
+      "Interface Port"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Cyborg Arm",
+      "Scanner Module"
+    ]
+  },
+  {
+    "handle": "@KillaSebi",
+    "name": "Agent 744",
+    "type": "KillaBear",
+    "class": "Feral Operative",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 4,
+    "traits": "Gray fur, dark sunglasses, stitches, action hero vibe, agent badge",
+    "abilities": [
+      "Cold Precision (bonus damage on focused attacks)",
+      "KillaSpaceGuard Protocol (enhanced reflexes and tactical awareness)",
+      "Shades of Death (targeting data, threat assessment, intimidation)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Dark Sunglasses",
+      "Agent Badge"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Dark Sunglasses",
+      "Agent Badge"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Sunny Bear",
+    "type": "KillaBear",
+    "class": "Medic/Support",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 4,
+    "def": 5,
+    "spd": 4,
+    "traits": "Dark brown fur, red glasses, yellow beanie",
+    "abilities": [
+      "Heal (d6 HP to ally, 1/battle)",
+      "Sunny Disposition (+1 morale to party)",
+      "Warm Embrace (remove fear/stun from ally, 1/battle)"
+    ],
+    "gear": [
+      "Red Glasses",
+      "Yellow Beanie"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Red Glasses",
+      "Yellow Beanie"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Burlap Jim",
+    "type": "KillaCub",
+    "class": "Bonded",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 4,
+    "spd": 5,
+    "traits": "Dark brown fur, burlap mask, scythe, baby Fire Suzuika companion",
+    "abilities": [
+      "Fire Suzuika Blast (d6 fire, 2-round cooldown)",
+      "Suzuika Bond (fire resistance)",
+      "Burlap Shroud (stealth +2, 1/battle)"
+    ],
+    "gear": [
+      "Burlap Mask",
+      "Small Scythe",
+      "Fire Suzuika Companion"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Burlap Mask",
+      "Small Scythe",
+      "Fire Suzuika Companion"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Shirokiba",
+    "type": "KillaBear",
+    "class": "Monk/Martial",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 5,
+    "traits": "Panda bear, white demon half-mask, vest, White Fang, Kenj\u014dkai warrior",
+    "abilities": [
+      "Flurry (two attacks at -2 ATK each)",
+      "White Fang Strike (d8 melee, 2-round cooldown)",
+      "Kenj\u014dkai Discipline (+2 DEF when focused, 1 round)"
+    ],
+    "gear": [
+      "White Demon Mask",
+      "Kenj\u014dkai Vest"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "White Demon Mask",
+      "Kenj\u014dkai Vest"
+    ]
+  },
+  {
+    "handle": "@AprilTheRoo",
+    "name": "Honey Bear",
+    "type": "KillaCub",
+    "class": "Stalker/Assassin",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 2,
+    "spd": 7,
+    "traits": "Yellow cub, black braids, blue eyes, aviator glasses, uniform, Book 1 rebel",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Quick & Nimble (+2 dodge)",
+      "Rebel's Resolve (ignore one killing blow, 1/battle)"
+    ],
+    "gear": [
+      "Aviator Glasses",
+      "Rebel Uniform"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Aviator Glasses",
+      "Rebel Uniform"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Pinky Fred",
+    "type": "KillaBear",
+    "class": "Chaos Brawler",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 4,
+    "spd": 4,
+    "traits": "Pink fur, FreddyBear mask, black backwards cap",
+    "abilities": [
+      "Wildcard (nat 19-20: random bonus effect)",
+      "Mask of Madness (+2 ATK, -1 DEF for 2 rounds, 1/battle)",
+      "Freddy Fright (fear, 1/battle)"
+    ],
+    "gear": [
+      "FreddyBear Mask",
+      "Black Cap"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "FreddyBear Mask",
+      "Black Cap"
+    ]
+  },
+  {
+    "handle": "unknown",
+    "name": "Shades",
+    "type": "KillaBit",
+    "class": "Medic/Support",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 1,
+    "def": 4,
+    "spd": 4,
+    "traits": "Pink, traffic cone hat, rainbow grill, rainbow shades",
+    "abilities": [
+      "Shield Boost (+5 temp HP to ally, 1/battle)",
+      "Scan (reveal weakness, 1/battle)",
+      "Rainbow Heal (d6 HP to ally, 1/battle)"
+    ],
+    "gear": [
+      "Rainbow Shades",
+      "Traffic Cone Hat"
+    ],
+    "backpack": [
+      "Self-powered (no supplies needed)",
+      "Built-in Scanner",
+      "Interface Port"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Rainbow Shades",
+      "Traffic Cone Hat"
+    ]
+  },
+  {
+    "handle": "@DCinNR",
+    "name": "Crusher (Primal)",
+    "type": "KillaBear",
+    "class": "Berserker",
+    "hp": 27,
+    "maxHp": 27,
+    "atk": 7,
+    "def": 3,
+    "spd": 4,
+    "traits": "Black fur, ice grills, dizzy eyes, caveman pelt, Chief of Tarlands tribe near Cinder Gulf",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Tribal Chief (allies +1 ATK, 1/battle)",
+      "Primal Smash (d10 melee, 3-round cooldown)"
+    ],
+    "gear": [
+      "Caveman Pelt",
+      "Ice Grills"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Caveman Pelt",
+      "Ice Grills"
+    ]
+  },
+  {
+    "handle": "@missifusita",
+    "name": "Lord Beardinand 3Deadly",
+    "type": "KillaBear",
+    "class": "Stalker/Assassin",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "White fur, 3D glasses, tongue out, alien-obsessed species hunter",
+    "abilities": [
+      "Ambush (+3 damage on first strike)",
+      "Species Hunter (bonus +2 damage vs non-bear enemies)",
+      "3D Analysis (scan enemy, reveal stats, 1/battle)"
+    ],
+    "gear": [
+      "3D Glasses",
+      "Hunter's Kit"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "3D Glasses",
+      "Hunter's Kit"
+    ]
+  },
+  {
+    "handle": "@FordFuknRanger",
+    "name": "Mean Muggin",
+    "type": "KillaBear",
+    "class": "Enforcer",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 6,
+    "def": 5,
+    "spd": 4,
+    "traits": "Beige fur, robot eyes (Threadsight Lenses / Weave-Eyes), black backward cap, gold grills",
+    "abilities": [
+      "Threadsight (see through walls/illusions)",
+      "Holdfast (protect adjacent ally)",
+      "Gold Grill Headbutt (d6+2 melee, 2-round cooldown)"
+    ],
+    "gear": [
+      "Threadsight Lenses",
+      "Gold Grills"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Threadsight Lenses",
+      "Gold Grills"
+    ]
+  },
+  {
+    "handle": "@BTdwayne",
+    "name": "Lilly Stardust",
+    "type": "KillaCub",
+    "class": "Stargazer",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 3,
+    "def": 3,
+    "spd": 7,
+    "traits": "Blue fur, anime starry eyes, blue ponytail with hair loop, bandage on forehead",
+    "abilities": [
+      "Stargazer Perception (auto-detect ambushes)",
+      "Stardust Burst (d6 radiant AoE, 3-round cooldown)",
+      "Celestial Dodge (+3 dodge, 1/battle)"
+    ],
+    "gear": [
+      "Star Map",
+      "Celestial Compass"
+    ],
+    "backpack": [
+      "Glow Stick",
+      "Snack Pack x2",
+      "Water Bottle",
+      "Small Rope (5m)",
+      "First Aid Kit (small)",
+      "Lighter",
+      "Compact Blanket"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Star Map",
+      "Celestial Compass"
+    ]
+  },
+  {
+    "handle": "@Kaliendo2",
+    "name": "Kalzompur",
+    "type": "X3 Mutant",
+    "class": "Undead Berserker",
+    "hp": 22,
+    "maxHp": 22,
+    "atk": 7,
+    "def": 3,
+    "spd": 5,
+    "traits": "Purple zombie bear, one red eye, torn/chewed ears, exposed stuffing",
+    "abilities": [
+      "Rage (below 50% HP: +1 ATK)",
+      "Undead Regeneration (passive HP recovery over time)",
+      "Mutant Frenzy (flurry of attacks, sacrificing accuracy for damage)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Exposed Bone Arm",
+      "Red Eye Focus"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Exposed Bone Arm",
+      "Red Eye Focus"
+    ]
+  },
+  {
+    "handle": "@dotmov_eth",
+    "name": "Si-Fi",
+    "type": "KillaCub",
+    "class": "Primal Guardian",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 4,
+    "def": 5,
+    "spd": 4,
+    "traits": "Yellow/golden fur, golden bear armor helmet, war medallion, golden gauntlets, Primal Native",
+    "abilities": [
+      "Golden Aegis (golden barrier absorbs damage for self or ally)",
+      "Ursoth's Blessing (heal or bolster defense)",
+      "Primal Roar (boosts allies, shakes enemies)"
+    ],
+    "gear": [
+      "Golden Bear Helm",
+      "War Medallion",
+      "Primal Gauntlets"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Golden Bear Helm",
+      "War Medallion",
+      "Primal Gauntlets"
+    ]
+  },
+  {
+    "handle": "@jawrrwiii",
+    "name": "Jaws",
+    "type": "KillaBear",
+    "class": "Bearserk / Skull Bear",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 8,
+    "def": 2,
+    "spd": 5,
+    "traits": "Cheetah/leopard fur, skull bursts from face (Ceta Ko curse), bone claws",
+    "abilities": [
+      "Ceta Ko Curse (massive damage burst + fear effect)",
+      "Bone Claw Frenzy (rapid multi-hit slashing)",
+      "Bearserk Rage (lower HP = higher ATK)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Bone Claws",
+      "Cheetah Hide (natural)"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Bone Claws",
+      "Cheetah Hide (natural)"
+    ]
+  },
+  {
+    "handle": "@CryptoMileHigh",
+    "name": "Ol' Red",
+    "type": "KillaBear",
+    "class": "Kenj\u014dkai Exchange Student",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 4,
+    "def": 4,
+    "spd": 5,
+    "traits": "Dark brown fur, red mullet, dizzy yellow eyes, Kenj\u014dkai Academy uniform",
+    "abilities": [
+      "Dizzy Vision (enemies suffer accuracy penalties)",
+      "Mullet Whip (stun on contact)",
+      "Late Arrival Rally (all allies gain temp stat boost)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Kenj\u014dkai Academy Uniform",
+      "Dizzy Specs"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Kenj\u014dkai Academy Uniform",
+      "Dizzy Specs"
+    ]
+  },
+  {
+    "handle": "@EJA725",
+    "name": "Cam Ice",
+    "type": "KillaBear",
+    "class": "Recon Operative",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 5,
+    "spd": 5,
+    "traits": "Green camo fur, safari hat, cyborg visor, ice grills",
+    "abilities": [
+      "Camo Cloak (near-invisibility for ambush or escape)",
+      "Cyborg Targeting (enhanced accuracy, weak point ID)",
+      "Ice Grill Intimidation (chance to freeze enemy in place)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Cyborg Visor",
+      "Safari Recon Hat",
+      "Ice Grills"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Cyborg Visor",
+      "Safari Recon Hat",
+      "Ice Grills"
+    ]
+  },
+  {
+    "handle": "@BabbelWow",
+    "name": "Mr. Bluebear Lennon",
+    "type": "KillaBear",
+    "class": "War Bard",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 4,
+    "def": 4,
+    "spd": 5,
+    "traits": "Blue fur, red Lennon glasses, black demon half-mask, purple scarf",
+    "abilities": [
+      "Battle Hymn (boost all allies ATK and morale)",
+      "Demon Mask Roar (sonic blast, damage + disorient)",
+      "Inspire Allies (remove negative status, grant bonus action)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Demon Half-Mask",
+      "Lennon Specs",
+      "Purple Scarf"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Demon Half-Mask",
+      "Lennon Specs",
+      "Purple Scarf"
+    ]
+  },
+  {
+    "handle": "@champlification",
+    "name": "Maurice",
+    "type": "KillaBear",
+    "class": "Chaos Brawler",
+    "hp": 25,
+    "maxHp": 25,
+    "atk": 5,
+    "def": 3,
+    "spd": 6,
+    "traits": "Beige fur, tongue out, pink feather jacket",
+    "abilities": [
+      "Wildcard (random bonus effect each attack)",
+      "Feather Flourish (damage + chance to blind/distract)",
+      "Taunt (force enemy to target Maurice)"
+    ],
+    "gear": [
+      "MotherBear Kit",
+      "Pink Feather Jacket",
+      "Party Animal Charm"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Pink Feather Jacket",
+      "Party Animal Charm"
+    ]
+  },
+  {
+    "handle": "@BPKillas",
+    "name": "Green Goblin",
+    "type": "Goblin (Ursus Native)",
+    "class": "Rift Runner Scrapper",
+    "hp": 18,
+    "maxHp": 18,
+    "atk": 6,
+    "def": 2,
+    "spd": 7,
+    "traits": "Green skin, red mohawk, boxing gloves, NOT a bear",
+    "abilities": [
+      "Scavenger's Cunning (find items/environmental advantages)",
+      "Mohawk Headbutt (high damage + stun chance)",
+      "Something From Nothing (1/battle: improvised trap/weapon/escape)"
+    ],
+    "gear": [
+      "Boxing Gloves",
+      "Goblin Grit"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Boxing Gloves",
+      "Goblin Grit"
+    ]
+  },
+  {
+    "handle": "@BPKillas",
+    "name": "Krusty",
+    "type": "KillaCub",
+    "class": "Terror Clown",
+    "hp": 20,
+    "maxHp": 20,
+    "atk": 4,
+    "def": 2,
+    "spd": 6,
+    "traits": "Purple fur, clown mask, red balloon, fangs",
+    "abilities": [
+      "Red Balloon Lure (mesmerize and draw enemy out of position)",
+      "Clown Mask Terror (powerful fear debuff)",
+      "Fang Frenzy (rapid bite assault, bonus vs feared targets)"
+    ],
+    "gear": [
+      "MotherBear Kit (Cub)",
+      "Clown Mask",
+      "Red Balloon",
+      "Purple Boots"
+    ],
+    "backpack": [
+      "Flashlight",
+      "GPS Beacon (offline)",
+      "Lighter",
+      "Emergency Rations x3",
+      "Water Filter",
+      "Carbon Fiber Rope (15m)",
+      "Compact Tent",
+      "First Aid Kit",
+      "Grappling Hook",
+      "Multi-tool"
+    ],
+    "status": "active",
+    "xp": 0,
+    "personalItems": [
+      "Clown Mask",
+      "Red Balloon",
+      "Purple Boots"
+    ]
+  }
+]
