@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "version": "1.0",
+    "note": "Loot drops from campaign encounters. All items reference items.json IDs. Strands are Thread Tokens."
+  },
+  "encounters": {
+    "swiftclaw_pack": {
+      "name": "Swiftclaw Pack",
+      "difficulty": "easy",
+      "guaranteed": ["forage_supplies"],
+      "random": [
+        {"item": "stone_kunai", "chance": 0.25},
+        {"item": "primal_spear", "chance": 0.10},
+        {"item": "overclock_charge", "chance": 0.15},
+        {"item": "hunters_bow", "chance": 0.05}
+      ],
+      "strands": {"min": 2, "max": 5},
+      "xp": 50
+    },
+    "ridgeback_herd": {
+      "name": "Ridgeback Herd",
+      "difficulty": "medium",
+      "guaranteed": ["ridgeback_scale_shield"],
+      "random": [
+        {"item": "bronze_shield", "chance": 0.15},
+        {"item": "flint_helmet", "chance": 0.20},
+        {"item": "wooden_buckler", "chance": 0.25},
+        {"item": "living_vine_armor", "chance": 0.05}
+      ],
+      "strands": {"min": 5, "max": 12},
+      "xp": 120
+    },
+    "dreadmaw_hunt": {
+      "name": "Dreadmaw Hunt",
+      "difficulty": "hard",
+      "guaranteed": ["bone_axe"],
+      "random": [
+        {"item": "steel_portal_spear", "chance": 0.15},
+        {"item": "raiders_helm", "chance": 0.20},
+        {"item": "spirit_walkers_shroud", "chance": 0.03},
+        {"item": "lava_fury_blast", "chance": 0.10},
+        {"item": "obsidian_knife", "chance": 0.20}
+      ],
+      "strands": {"min": 10, "max": 25},
+      "xp": 250
+    },
+    "goblin_raiders": {
+      "name": "Goblin Raiders",
+      "difficulty": "easy",
+      "guaranteed": ["sling_shot"],
+      "random": [
+        {"item": "rusty_blade", "chance": 0.30},
+        {"item": "magnetic_jam", "chance": 0.15},
+        {"item": "bearclaw_dagger", "chance": 0.10},
+        {"item": "chemical_cocktail", "chance": 0.08}
+      ],
+      "strands": {"min": 2, "max": 6},
+      "xp": 60
+    },
+    "rift_runners": {
+      "name": "Rift Runners",
+      "difficulty": "medium",
+      "guaranteed": ["portal_rock_attack"],
+      "random": [
+        {"item": "fireburst_portal", "chance": 0.15},
+        {"item": "fomobit_glitch", "chance": 0.20},
+        {"item": "supply_portal_run", "chance": 0.25},
+        {"item": "twin_portal_shot", "chance": 0.10},
+        {"item": "bootstrap_paradox", "chance": 0.03}
+      ],
+      "strands": {"min": 5, "max": 15},
+      "xp": 150
+    },
+    "fungal_horde": {
+      "name": "Fungal Horde",
+      "difficulty": "medium",
+      "guaranteed": ["mushroom_medicine"],
+      "random": [
+        {"item": "poison_spores", "chance": 0.25},
+        {"item": "entangling_vines", "chance": 0.20},
+        {"item": "antivenom_vial", "chance": 0.15},
+        {"item": "vine_snare", "chance": 0.20},
+        {"item": "natures_embrace", "chance": 0.03}
+      ],
+      "strands": {"min": 4, "max": 10},
+      "xp": 100
+    },
+    "bone_pickers": {
+      "name": "Bone Pickers",
+      "difficulty": "medium",
+      "guaranteed": ["skull_emergence"],
+      "random": [
+        {"item": "arcturus_bone_guard", "chance": 0.05},
+        {"item": "bone_reckoning", "chance": 0.10},
+        {"item": "salt_pan_harvest", "chance": 0.15},
+        {"item": "accord_blessing", "chance": 0.08},
+        {"item": "wolf_pelt", "chance": 0.12}
+      ],
+      "strands": {"min": 5, "max": 12},
+      "xp": 130
+    },
+    "volcanic_salamanders": {
+      "name": "Volcanic Salamanders",
+      "difficulty": "medium",
+      "guaranteed": ["fireburst_portal"],
+      "random": [
+        {"item": "ashen_cloak", "chance": 0.20},
+        {"item": "flameguard_shield", "chance": 0.10},
+        {"item": "lava_fury_blast", "chance": 0.08},
+        {"item": "inferno_gate", "chance": 0.05},
+        {"item": "purifying_flame", "chance": 0.25}
+      ],
+      "strands": {"min": 6, "max": 14},
+      "xp": 140
+    },
+    "frost_beasts": {
+      "name": "Frost Beasts",
+      "difficulty": "hard",
+      "guaranteed": ["ice_ranzu_breath"],
+      "random": [
+        {"item": "frostward_pendant", "chance": 0.20},
+        {"item": "glacial_aegis", "chance": 0.10},
+        {"item": "frozen_wind", "chance": 0.08},
+        {"item": "ice_fury_strike", "chance": 0.05},
+        {"item": "permafrost_mail", "chance": 0.03}
+      ],
+      "strands": {"min": 8, "max": 20},
+      "xp": 200
+    },
+    "parasite_nest": {
+      "name": "Parasite Nest",
+      "difficulty": "hard",
+      "guaranteed": ["parasitic_emergence"],
+      "random": [
+        {"item": "chemical_cocktail", "chance": 0.15},
+        {"item": "poison_spores", "chance": 0.20},
+        {"item": "antivenom_vial", "chance": 0.25},
+        {"item": "hollow_fang_talisman", "chance": 0.08}
+      ],
+      "strands": {"min": 8, "max": 18},
+      "xp": 180
+    },
+    "skull_night": {
+      "name": "Skull Night (Ceta Ko Rising)",
+      "difficulty": "hard",
+      "guaranteed": ["ceta_kos_curse"],
+      "random": [
+        {"item": "skull_emergence", "chance": 0.25},
+        {"item": "bone_axe", "chance": 0.15},
+        {"item": "spirit_ward", "chance": 0.10},
+        {"item": "spirit_walkers_shroud", "chance": 0.02}
+      ],
+      "strands": {"min": 10, "max": 22},
+      "xp": 220
+    },
+    "stormhorn_stampede": {
+      "name": "Stormhorn Stampede",
+      "difficulty": "hard",
+      "guaranteed": ["lightning_spark"],
+      "random": [
+        {"item": "grounding_chain", "chance": 0.20},
+        {"item": "stormbreaker_buckler", "chance": 0.10},
+        {"item": "lightning_bolt", "chance": 0.15},
+        {"item": "lightning_storm", "chance": 0.05},
+        {"item": "stormfire_mantle", "chance": 0.02}
+      ],
+      "strands": {"min": 8, "max": 20},
+      "xp": 200
+    },
+    "patches_encounter": {
+      "name": "Patches Sighting",
+      "difficulty": "varies",
+      "guaranteed": ["patches_leftovers"],
+      "random": [
+        {"item": "forage_supplies", "chance": 0.30},
+        {"item": "mushroom_medicine", "chance": 0.25},
+        {"item": "emergency_cache", "chance": 0.15},
+        {"item": "regroup_formation", "chance": 0.20}
+      ],
+      "strands": {"min": 3, "max": 8},
+      "xp": 75
+    },
+    "boss_hive_overlord": {
+      "name": "Hive Overlord (Boss)",
+      "difficulty": "boss",
+      "guaranteed": ["godly_blessing", "spirit_ward"],
+      "random": [
+        {"item": "ursoths_blessing", "chance": 0.10},
+        {"item": "void_shell_armor", "chance": 0.05},
+        {"item": "mirror_of_opposition", "chance": 0.15},
+        {"item": "cataclysm_quake", "chance": 0.10},
+        {"item": "hive_raid_storm", "chance": 0.08},
+        {"item": "thermal_regulator", "chance": 0.12}
+      ],
+      "strands": {"min": 20, "max": 50},
+      "xp": 500
+    }
+  }
+}
